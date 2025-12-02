@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela principal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-800 text-white">
+    <header class="bg-green-900 shado-lg">
+        <nav class="max-w-full mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24">
+                <div class="flex justify-center">
+                    <a href="#">
+                        <img src="img/logo.png" class="w-26 h-14" alt="Logo">
+                    </a>
+                    <div class="flex items-center space-x-8 h-16">
+                        <a href="#" class="text-white px-3 py-2 text-base font-medium bg-green-secondary rounded-lg transition duration-300 hover:scale-105">Início</a>
+                        <a href="" class="hover:text-gray px-3 py-2 text-base font-medium transition duration-300 hover:scale-105">Cadastro</a>
+                        <a href="" class="hover:text-gray px-3 py-2 text-base font-medium transition duration-300 hover:scale-105">Gerenciamento de Estoque</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="py-8 px-4 sm:px-6 lg:px-8 bg-dark-backgorund">
+        <h1 class="text-4xl font-bold mb-6">Dashboard</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="text-center bg-content-area bg-green-900 p-5 rounded-xl shadow-lg border-l-4 border-green-500 hover:scale-[1.03] transition duration-300 flex flex-col items-center justify-center">
+                <p class="text-white text-base font-medium truncate">Estoque Total</p>
+                <p class="text-3xl font-extrabold text-green-500 mt-1">15.000</p>
+                <p class="text-white text-sm mt-2">Volume total de refrigerantes</p>
+            </div>
+            <div class="text-center bg-content-area bg-green-900 p-5 rounded-xl shadow-lg border-l-4 border-purple-500 hover:scale-[1.03] transition duration-300 flex flex-col items-center justify-center">
+                <p class="text-white text-base font-medium truncate">Itens em Falta</p>
+                <p class="text-3xl font-extrabold text-purple-500 mt-1">21</p>
+                <p class="text-white text-sm mt-2">Unidades abaixo do mínimo</p>
+            </div>
+            <div class="text-center bg-content-area bg-green-900 p-5 rounded-xl shadow-lg border-l-4 border-red-500 hover:scale-[1.03] transition duration-300 flex flex-col items-center justify-center">
+                <p class="text-white text-sm font-medium truncate">Vendas do Ano(R$)</p>
+                <p class="text-3xl font-extrabold text-red-500 mt-1">3.450</p>
+                <p class="text-white text-sm mt-2">+12% em relação a ontem</p>
+            </div>
+            <div class="bg-content-area bg-green-900 p-5 rounded-xl shadow-lg border-l-4 border-gray-300 hover:scale-[1.03] transition duration-300 flex flex-col items-center justify-center">
+                <p class="text-white text-sm font-medium truncate">Mais vendido</p>
+                <p class="text-3xl font-extrabold text-gray-300 mt-1">Fanta Laranja 2L</p>
+                <img src="img/fantaLA.webp" class="h-24">
+            </div> 
+        </div>
+    </main>
+    <footer></footer>
+</body>
+</html>
